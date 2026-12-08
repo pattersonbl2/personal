@@ -61,10 +61,10 @@
       "@type" "Person"
       "name" site.Params.author
       "jobTitle" site.Params.role
-      "worksFor" (dict "@type" "Organization" "name" site.Params.company)
       "url" site.BaseURL
       "image" (site.Params.imageUrl | absURL)
       "sameAs" $sameAs }}
+{{- if not site.Params.openToWork }}{{ $person = merge $person (dict "worksFor" (dict "@type" "Organization" "name" site.Params.company)) }}{{ end }}
 {{- with site.Params.description }}{{ $person = merge $person (dict "description" .) }}{{ end }}
 {{- with site.Params.email }}{{ $person = merge $person (dict "email" (printf "mailto:%s" .)) }}{{ end }}
 {{- with site.Params.knowsAbout }}{{ $person = merge $person (dict "knowsAbout" .) }}{{ end }}
