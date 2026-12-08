@@ -60,6 +60,10 @@ PROFESSIONAL EXPERIENCE
 - **Personal Homelab Platform (2024 – Present)** Multi-node Kubernetes platform (Proxmox/K3s) with GitOps (ArgoCD/Terraform), full Prometheus/Grafana/Loki observability; agentic workflows read observed log errors and performance metrics to drive stability and scaling tests.
 - **ark31.info (2025 – Present)** Personal site and portfolio: Hugo with a custom theme and a Go backend on GCP Cloud Run.
 
+CERTIFICATIONS
+
+AWS Certified Solutions Architect – Associate
+
 EDUCATION
 
 **Virginia Commonwealth University, Richmond, VA:** _Bachelor of Science, Sociology_
