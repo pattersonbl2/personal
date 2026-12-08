@@ -30,7 +30,7 @@ params:
   openToWork: true
   tagline: 'I build Kubernetes platforms and production observability for AI agents that teams can actually debug.'
   location: 'Charlotte, NC'
-  availability: 'Remote · open to work: senior Platform / SRE & AI observability roles'
+  availability: 'Open to remote, hybrid or on-site · open to work: senior Platform / SRE & AI observability roles'
   email: 'bpatterson@ark31.info'
   description: 'Brandon Patterson is a Platform Engineer / SRE in Charlotte, NC focused on production observability for AI products — LangSmith agent tracing, Datadog SLOs, Kubernetes, GitOps, and Terraform on GCP and AWS. Open to work. Previously at Jasper AI and Mozilla.'
   imageUrl: '/images/bleach-styled-image.png'
