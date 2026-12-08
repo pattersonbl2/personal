@@ -6,7 +6,7 @@
   {{- with site.Params.imageUrl }}
   <img class="hero-photo load" style="--i:0" src="{{ . | absURL }}" alt="{{ site.Params.imageAlt | default site.Params.author }}" width="72" height="72">
   {{- end }}
-  <p class="hero-role load" style="--i:1">{{ site.Params.role }} · <em>{{ site.Params.company }}</em></p>
+  <p class="hero-role load" style="--i:1">{{ site.Params.role }} · <em>{{ if site.Params.openToWork }}Open to work{{ else }}{{ site.Params.company }}{{ end }}</em></p>
   <h1 class="hero-name load" style="--i:2">{{ site.Params.author }}</h1>
   {{- with site.Params.tagline }}
   <p class="hero-tagline load" style="--i:3">{{ . }}</p>
