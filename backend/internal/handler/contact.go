@@ -12,6 +12,8 @@ import (
 	"time"
 	"unicode/utf8"
 
+	"ark31/backend/internal/clientip"
+
 	"github.com/resend/resend-go/v3"
 )
 
@@ -174,16 +176,7 @@ func wantsJSON(r *http.Request) bool {
 }
 
 func clientIP(r *http.Request) string {
-	if cf := r.Header.Get("CF-Connecting-IP"); cf != "" {
-		return strings.TrimSpace(cf)
-	}
-	if forwarded := r.Header.Get("X-Forwarded-For"); forwarded != "" {
-		if idx := strings.Index(forwarded, ","); idx >= 0 {
-			return strings.TrimSpace(forwarded[:idx])
-		}
-		return strings.TrimSpace(forwarded)
-	}
-	return r.RemoteAddr
+	return clientip.From(r)
 }
 
 // isTimingSuspicious reports whether form_ts indicates a bot-like fill time.
