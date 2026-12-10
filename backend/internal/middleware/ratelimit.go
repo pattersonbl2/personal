@@ -3,9 +3,10 @@ package middleware
 import (
 	"log"
 	"net/http"
-	"strings"
 	"sync"
 	"time"
+
+	"ark31/backend/internal/clientip"
 )
 
 // RateLimit returns a handler that limits requests per IP.
@@ -38,17 +39,7 @@ func RateLimit(next http.Handler, limit int, window time.Duration) http.Handler 
 	}()
 
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
-		ip := r.RemoteAddr
-		// Prefer Cloudflare's real IP when behind CF; otherwise X-Forwarded-For (first = client)
-		if cf := r.Header.Get("CF-Connecting-IP"); cf != "" {
-			ip = strings.TrimSpace(cf)
-		} else if forwarded := r.Header.Get("X-Forwarded-For"); forwarded != "" {
-			if idx := strings.Index(forwarded, ","); idx >= 0 {
-				ip = strings.TrimSpace(forwarded[:idx])
-			} else {
-				ip = strings.TrimSpace(forwarded)
-			}
-		}
+		ip := clientip.From(r)
 
 		mu.Lock()
 		now := time.Now()
