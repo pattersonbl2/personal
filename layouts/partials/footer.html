@@ -3,7 +3,7 @@
     <span class="footer-copy">© {{ now.Year }} {{ site.Params.author }}</span>
     <span class="footer-privacy">Anonymous, cookieless visit stats via Cloudflare Web Analytics</span>
     <div class="footer-links">
-      <a href="https://consulting.ark31.info">Consulting</a>
+      <a href="/consulting/">Consulting</a>
       {{- range site.Params.socialIcons }}
       <a href="{{ .url }}" target="_blank" rel="noopener" aria-label="{{ .name }}">
         {{- partial "svg-icon.html" (dict "name" .name "size" "16") }}
