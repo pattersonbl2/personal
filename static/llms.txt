@@ -36,7 +36,7 @@ CircleCI, Jenkins), FinOps, GCP, AWS, Go, Python.
 - Resume: https://ark31.info/resume/
 - Consulting services: https://ark31.info/consulting/
 - Blog: https://ark31.info/posts/
-- Contact: https://ark31.info/contact/
+- Contact: https://consulting.ark31.info/#intake
 
 ## Links
 

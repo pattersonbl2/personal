@@ -13,12 +13,12 @@ faq:
   - q: "What is your experience with Kubernetes?"
     a: "Brandon has operated multi-tenant Kubernetes clusters supporting 50M+ users, runs a multi-node Proxmox + K3s homelab with 19 ArgoCD-managed applications, and works across GKE, EKS, and K3s with Helm, Cilium, MetalLB, and VXLAN networking."
   - q: "How do I get in touch?"
-    a: "Send a message through the contact form at ark31.info/contact, or email bpatterson@ark31.info. Brandon typically responds within a day or two."
+    a: "Send a note through the intake form at consulting.ark31.info, or email bpatterson@ark31.info. Brandon typically responds within a day or two."
 ---
 
 I help small and mid-sized teams stand up production-grade infrastructure, ship faster with less toil, and put a credible presence on the web. Five years of hands-on platform engineering across AWS, GCP, and Kubernetes — most recently at Jasper.ai and Mozilla.
 
-If any of the work below sounds like what you need, [send a message](/contact/) and I'll get back to you.
+If any of the work below sounds like what you need, [send a message](https://consulting.ark31.info/#intake) and I'll get back to you.
 
 ## Services
 
@@ -74,4 +74,4 @@ I take on engagements in three shapes — pick whichever fits the problem.
 
 ## Get in touch
 
-[Send a message →](/contact/)
+[Send a message →](https://consulting.ark31.info/#intake)

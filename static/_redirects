@@ -4,7 +4,8 @@
 # Ensure trailing slashes for directories (redirect without slash to with slash)
 /archives /archives/ 301
 /resume /resume/ 301
-/contact /contact/ 301
+/contact https://consulting.ark31.info/#intake 301
+/contact/ https://consulting.ark31.info/#intake 301
 /posts /posts/ 301
 
 # Retired K8s Learn posts
