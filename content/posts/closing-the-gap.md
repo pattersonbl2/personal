@@ -34,4 +34,4 @@ Three things I'd tell anyone staring at the same mountain:
 2. **Write it down publicly.** Every post on this site doubled as interview material.
 3. **The gap is smaller than it feels.** Eight months of deliberate, hands-on work changed my trajectory completely.
 
-If you're working through something similar and want to talk platforms, GitOps, or career transitions — [get in touch](/contact/).
+If you're working through something similar and want to talk platforms, GitOps, or career transitions — [get in touch](https://consulting.ark31.info/#intake).

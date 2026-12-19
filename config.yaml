@@ -81,7 +81,7 @@ menu:
       url: /resume/
       weight: 20
     - name: Contact
-      url: /contact/
+      url: https://consulting.ark31.info/#intake
       weight: 40
 
 outputs:
