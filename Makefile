@@ -5,4 +5,4 @@ newpost:
 
 # Generate resume PDF. Requires: pandoc + BasicTeX (brew install pandoc basictex)
 resume-pdf:
-	sed '/{{< resume-download >}}/d' content/resume.md | pandoc -f markdown -o backend/resume.pdf --metadata title="Resume" -V geometry:margin=0.7in -V fontsize=10pt --pdf-engine=pdflatex
+	awk 'NR==1&&/^---$$/{f=1;next} f&&/^---$$/{f=0;next} !f&&!/resume-download/' content/resume.md | pandoc -f markdown -o backend/resume.pdf -V geometry:margin=0.7in -V fontsize=10pt --pdf-engine=pdflatex

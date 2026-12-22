@@ -11,9 +11,9 @@ description: "Resume of Brandon Patterson — Platform / SRE engineer focused on
 
 ### Charlotte, NC | bpatterson@ark31.info | ark31.info | linkedin.com/in/pattersonbl2
 
-Platform / SRE engineer with 6 years in DevOps and SRE, 5 of them running production Kubernetes on GCP and AWS. At Jasper.ai, one of three platform engineers supporting 30 engineers across a 9-service production platform: built the Terraform delivery pipeline end to end, rebuilt Datadog observability and on-call, stabilized ArgoCD delivery, and helped cut cloud spend by $90K+. At Mozilla, ran multi-tenant Kubernetes serving 50M+ users and migrated services onto the shared GKE platform.
+Platform / SRE engineer with 6 years in DevOps and SRE, 5 of them running production Kubernetes on GCP and AWS. At Jasper.ai, one of three platform engineers supporting 30 engineers: cut infrastructure change time from about 30 hours to 10 minutes, reduced ArgoCD sync failures from about 60% to 10%, and helped cut cloud spend by $90K+. At Mozilla, ran multi-tenant Kubernetes serving 50M+ users and migrated services onto the shared GKE platform.
 
-CORE COMPETENCIES
+### CORE COMPETENCIES
 
 **Platforms & IaC:** Kubernetes (GKE, K3s), Terraform, Atlantis, ArgoCD, Helm, GitHub Actions, Docker, GCP (Cloud Run, BigQuery, Cloud SQL), AWS  
 **Observability & AI:** Datadog (SLOs, on-call, RUM), Prometheus/Grafana/Loki, LangSmith agent tracing, LLM golden signals (latency, cost, quality), FinOps / cloud cost optimization  
@@ -21,27 +21,29 @@ CORE COMPETENCIES
 **Networking:** VXLAN, Kubernetes networking, BGP, NGINX, DNS/TLS  
 **Languages:** Python, Go, JavaScript/TypeScript, Bash
 
-PROFESSIONAL EXPERIENCE
+### PROFESSIONAL EXPERIENCE
 
 **DevOps / Platform Engineer |** Jasper.ai | Remote | Dec 2025 – Dec 2026
 
 - One of three platform engineers supporting 30 engineers and a production web platform split into 9 services.
-- Designed and built the Terraform delivery pipeline end to end on Atlantis: PR-driven plan and apply with approval gates, drift detection, and tiered permission scopes that let developers ship infrastructure changes without waiting on the platform team.
-- Rebuilt Datadog observability across multiple engineering teams: consolidated SLOs, standardized monitor tagging and routing, retired hundreds of low-signal alerts, and shipped RUM dashboards and team-based on-call schedules.
-- Laid the groundwork for service-ownership mapping that the principal SRE extended into org-wide SRE metrics.
-- ArgoCD SME: owned the GitOps delivery pipeline. Fixed the CMP server and repo-server failures behind production sync failures, cleared false-positive app states caused by auto-generated metadata, enabled auto-sync on all services, and added automated post-merge sync refresh, Helm-based RBAC, and Terraform Workload Identity Federation.
-- Built production tracing for Jasper's AI agents in LangSmith, feeding latency, cost, error, and quality signals into Datadog SLOs and on-call.
-- Built agent-driven triage that reads log errors and performance metrics, proposes root causes, and runs targeted stability and load tests to confirm fixes and capacity limits.
-- Responded to critical production incidents, patched CVEs, and led urgent remediation of a compromised Trivy GitHub Action across Security and DevOps.
-- Worked with forward-deployed engineers to keep their deployments in line with development patterns and reshape their deployment flows.
+- Cut infrastructure change time from about 30 hours to 10 minutes by designing and building an Atlantis pipeline that replaced local Terraform runs, with approval gates, drift detection, and tiered permissions.
+- Cut production ArgoCD sync failures from about 60% to 10% by fixing CMP server and repo-server issues, reducing developer retries.
+- Cleared false-positive ArgoCD app states, enabled auto-sync on all services, and added automated post-merge sync refresh, Helm-based RBAC, and Terraform Workload Identity Federation.
 - Helped cut platform cloud spend by $90K+ over 12 months.
+- Cut Datadog monitors from 820 to under 400, consolidating SLOs, standardizing alert routing, and shipping RUM dashboards.
+- Established a starting point for service teams to own their services, with team-based on-call schedules.
+- Built LangSmith tracing for AI agents, feeding latency, cost, error, and quality signals into Datadog SLOs and on-call.
+- Built agent-driven triage that proposes root causes from logs and metrics, then runs targeted stability and load tests.
+- Led urgent remediation of a compromised Trivy GitHub Action across Security and DevOps, alongside incident response and CVE patching.
 
 **Site Reliability Engineer |** Mozilla | Remote | 2023 – 2025
 
-- Migrated two production services onto Mozilla's shared GKE platform as part of a move away from sprawled, per-service infrastructure: one moved to shared GKE with its SES email setup split into its own account, the other ported directly to the shared cluster.
-- Built new GCP infrastructure from scratch, cutting deployment time from hours to seconds via reusable Terraform patterns.
-- Operated multi-tenant Kubernetes clusters supporting 50M+ users, maintaining availability and platform consistency at scale.
-- Built Helm charts and GitHub Actions pipelines standardizing deployments; served as incident responder driving root-cause analysis and reliability follow-through.
+- Operated multi-tenant Kubernetes clusters serving 50M+ users, maintaining availability and consistency at scale.
+- Independently migrated two production services to Mozilla's shared GKE platform, moving from Jenkins to Argo-based deployments and cutting deployment time from about 1 hour to a couple of minutes.
+- Adapted reusable Terraform templates to each app's needs, including a move to IAM database authentication, and rebuilt BigQuery monitoring within the application.
+- Moved one service's SES email setup into its own account.
+- Standardized deployments with Helm charts and GitHub Actions pipelines.
+- Served as incident responder, driving root-cause analysis and reliability follow-through.
 
 **Software Engineer, Hubs Support |** Mozilla | Remote | 2021 – 2023
 
@@ -56,13 +58,13 @@ PROFESSIONAL EXPERIENCE
 
 ### SPECIAL PROJECTS
 
-- **Personal Homelab Platform (2024 – Present)** Multi-node Kubernetes platform (Proxmox/K3s) with GitOps (ArgoCD/Terraform), full Prometheus/Grafana/Loki observability; agentic workflows read observed log errors and performance metrics to drive stability and scaling tests.
+- **Personal Homelab Platform (2024 – Present)** Multi-node Kubernetes platform (Proxmox/K3s) with GitOps (ArgoCD/Terraform), VyOS gateway, Suricata, local LLM inference with Ollama, and full Prometheus/Grafana/Loki observability; agentic workflows read observed log errors and performance metrics to drive stability and scaling tests.
 - **ark31.info (2025 – Present)** Personal site and portfolio: Hugo with a custom theme and a Go backend on GCP Cloud Run.
 
-CERTIFICATIONS
+### CERTIFICATIONS
 
 AWS Certified Solutions Architect – Associate
 
-EDUCATION
+### EDUCATION
 
 **Virginia Commonwealth University, Richmond, VA:** _Bachelor of Science, Sociology_
